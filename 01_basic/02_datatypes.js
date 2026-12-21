@@ -28,6 +28,7 @@ object==>vvimp
 
 console.log(typeof "yagya")
 console.log(typeof age)
+console.log(typeof name)
 
 console.log(typeof null)   //----->ans: object  controversial
 console.log(typeof undefined)  // -----> ans: undefined

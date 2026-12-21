@@ -1,10 +1,10 @@
 
 let score = "33"
 /*
-//manytimes we dont know what is datatype as we get it fro,m backend or etc form
+//manytimes we dont know what is datatype as we get it from backend or etc form
 console.log(typeof score)
 
-let valueInNumber = Number(score)   //in RHS 'N' must be captal
+let valueInNumber = Number(score)   //in RHS 'N' must be capital
 console.log(typeof valueInNumber)
 
 // now issue arises if score = "33abc" or string
@@ -52,7 +52,7 @@ let str2 = " Parasar"
 let str3 = str1 + str2
 console.log(str3)   // Yagya Parasar
 console.log(str1 + str2);   // Yagya Parasar
-
+//imp below
 console.log("1" + 2 + 2)  //122
 console.log(1 + "2" + 2)  //122
 console.log(1 + 2 + "2");   //32

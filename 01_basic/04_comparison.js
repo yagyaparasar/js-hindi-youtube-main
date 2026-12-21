@@ -24,7 +24,7 @@ Relational operators convert null to 0, equality (==) does not */
 
 //=== is used for strict comparison with no conversion in datatypes
 
-console.log("2" === 2)
+console.log("2" === 2)    //ans : false since string and number are different datatypes
 
 
 

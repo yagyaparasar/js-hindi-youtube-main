@@ -19,4 +19,4 @@ console.table([accountId, accountEmail, accountPassword, accountCity, accountSta
 //let does not face block-scope issue in js
 /*thus, let is used in dedclaring variables
 const is used in declaring constants
-DONT USE var*/
+DONT USE var*/  
