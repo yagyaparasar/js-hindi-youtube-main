@@ -3,11 +3,12 @@ const score = 123.8999
 
 const balance = new Number(123.678)
 
-console.log(balance.toString); //converts to string
+console.log(balance.toString()); //converts to string
 
-console.log(balance.toString.length)
+console.log(balance.toString().length)  // returns 7 since it is a function and not a property & 1,2,3,.,6,7,8 : 7 characters
 
-console.log(balance.toFixed(2))   //returns value in string----->123.68
+
+console.log(balance.toFixed(2))   //returns value  in string----->123.68 since it rounds off the value to 2 decimal places
 
 const hundreds = 10000000
 
