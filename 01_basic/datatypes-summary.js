@@ -10,7 +10,7 @@ let userName  //rn it is undefined
 
 const id = Symbol('123')
 const anotherId = Symbol('123')
-console.log(id === anotherId)  //false
+console.log(id === anotherId)  //false since symbol is unique and immutable
 
 const bigNumber = 11111111222n   //big int  : add n at end of it to represent it as big int
 

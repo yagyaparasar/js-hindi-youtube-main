@@ -14,7 +14,7 @@ console.log(myDate.toJSON())  //2026-02-12T13:40:55.487Z
 console.log(myDate.toTimeString())  //19:10:55 GMT+0530 (India Standard Time)
 
 
-console.log(typeof myDate);  //object
+console.log(typeof myDate);  //object 
 
 //to print desired date
 let myCreatedDate = new Date(2023, 0, 23)  //here 2023-->year ; 0--->month denotion in order numeric  ;  23--->date
