@@ -5,10 +5,11 @@ const dc_heroes = ["Batman", "superman"]
 /*marvel_heroes.push(dc_heroes)  //it has a problem see below result
 console.log(marvel_heroes)    //[ 'thor', 'ironman', 'Spiderman', [ 'Batman', 'superman' ] ]     here no of elements = 4
 
+//imp eg
 console.log(marvel_heroes[3][0])   //Batman
 
 marvel_heroes.concat(dc_heroes)
-console.log(marvel_heroes)     //[ 'thor', 'ironman', 'Spiderman', [ 'Batman', 'superman' ]  ----> it creates a new array without changing older two
+console.log(marvel_heroes)     //[ 'thor', 'ironman', 'Spiderman', 'Batman', 'superman' ]  ----> it creates a new array without changing older two
 */
 
 const all_Heroes = marvel_heroes.concat(dc_heroes)
@@ -35,7 +36,7 @@ console.log(Array.from({ name: "Yagya" }))
 //convert multiples variables/set of elements to array
 let score1 = 100
 let score2 = 200
-score3 = 300
+let score3 = 300
 console.log(Array.of(score1, score2, score3))   // [100,200,300]
 
 

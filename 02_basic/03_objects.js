@@ -28,7 +28,7 @@ console.log(JsUser.age)   //21
 console.log(JsUser["age"]) //21
 console.log(JsUser["lastLoginDays"])  //Mon , Tues , Sun
 //console.log(JsUser."fullname");  //error
-console.log(JsUser["Fullname"])
+console.log(JsUser["Fullname"])   // Yash babu
 console.log(JsUser[mySym])   //mykey1
 console.log(JsUser.mySym)    //mykey2
 console.log(typeof JsUser.mySym)   //string
@@ -58,9 +58,11 @@ console.log(JsUser.greeting())
 //introduction to this 
 JsUser.greetingTwo = function () {
     console.log(`This is your name:${this.name}`)
+    console.log(`This is your age : ${this.age}`)
 
 }
-console.log(JsUser.greetingTwo())
+console.log(JsUser.greetingTwo())  // This is your name: Yash chopra
+                                  // This is your age : 21
 
 
 
